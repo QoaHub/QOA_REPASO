@@ -1,0 +1,6 @@
+Título del Escenario: [Describe brevemente qué se está probando]
+Objetivo: [Propósito de la prueba, qué se quiere lograr]
+Precondiciones: [Condiciones necesarias para ejecutar la prueba, por ejemplo, datos preexistentes, configuraciones específicas]
+Pasos de Ejecución: [Pasos específicos para ejecutar la prueba, acciones que el probador debe realizar]
+Criterios de Éxito: [Cómo se determinará si la prueba es exitosa]
+Postcondiciones: [Estado esperado del sistema después de completar la prueba]
